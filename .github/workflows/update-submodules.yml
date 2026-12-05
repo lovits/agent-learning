@@ -1,0 +1,39 @@
+name: Update upstream references
+
+on:
+  schedule:
+    # 09:17 Asia/Shanghai; avoid the start-of-hour scheduling peak.
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-upstream-references
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository and upstream references
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          submodules: true
+      - name: Update references and commit changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git submodule update --init --remote --checkout
+          git add -- pi-from-scratch claude-code-from-scratch
+          if git diff --cached --quiet; then
+            echo "Both upstream references are already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update upstream references'
+          git push origin HEAD:main

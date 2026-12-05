@@ -1,0 +1,8 @@
+[submodule "pi-from-scratch"]
+	path = pi-from-scratch
+	url = https://github.com/SaladDay/pi-from-scratch.git
+	branch = main
+[submodule "claude-code-from-scratch"]
+	path = claude-code-from-scratch
+	url = https://github.com/Windy3f3f3f3f/claude-code-from-scratch.git
+	branch = main
