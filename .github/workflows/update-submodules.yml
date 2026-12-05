@@ -23,14 +23,15 @@ jobs:
         with:
           ref: main
           submodules: true
+          fetch-depth: 1
       - name: Update references and commit changes
         shell: bash
         run: |
           set -euo pipefail
-          git submodule update --init --remote --checkout
-          git add -- pi-from-scratch claude-code-from-scratch
+          git submodule update --init --remote --checkout --depth 1
+          git add --update
           if git diff --cached --quiet; then
-            echo "Both upstream references are already current."
+            echo "All upstream references are already current."
             exit 0
           fi
           git config user.name 'github-actions[bot]'

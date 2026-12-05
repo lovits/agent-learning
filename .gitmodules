@@ -1,8 +1,45 @@
-[submodule "pi-from-scratch"]
-	path = pi-from-scratch
+[submodule "01-from-scratch/pi-from-scratch"]
+	path = 01-from-scratch/pi-from-scratch
 	url = https://github.com/SaladDay/pi-from-scratch.git
 	branch = main
-[submodule "claude-code-from-scratch"]
-	path = claude-code-from-scratch
+	shallow = true
+[submodule "01-from-scratch/claude-code-from-scratch"]
+	path = 01-from-scratch/claude-code-from-scratch
 	url = https://github.com/Windy3f3f3f3f/claude-code-from-scratch.git
 	branch = main
+	shallow = true
+[submodule "01-from-scratch/claw0"]
+	path = 01-from-scratch/claw0
+	url = https://github.com/shareAI-lab/claw0.git
+	branch = main
+	shallow = true
+[submodule "02-agents/codex"]
+	path = 02-agents/codex
+	url = https://github.com/openai/codex.git
+	branch = main
+	shallow = true
+[submodule "02-agents/hermes-agent"]
+	path = 02-agents/hermes-agent
+	url = https://github.com/NousResearch/hermes-agent.git
+	branch = main
+	shallow = true
+[submodule "03-memory-and-context/mem0"]
+	path = 03-memory-and-context/mem0
+	url = https://github.com/mem0ai/mem0.git
+	branch = main
+	shallow = true
+[submodule "03-memory-and-context/memgpt-letta"]
+	path = 03-memory-and-context/memgpt-letta
+	url = https://github.com/letta-ai/letta-code.git
+	branch = main
+	shallow = true
+[submodule "03-memory-and-context/openviking"]
+	path = 03-memory-and-context/openviking
+	url = https://github.com/volcengine/OpenViking.git
+	branch = main
+	shallow = true
+[submodule "04-evaluation/deepeval"]
+	path = 04-evaluation/deepeval
+	url = https://github.com/confident-ai/deepeval.git
+	branch = main
+	shallow = true
