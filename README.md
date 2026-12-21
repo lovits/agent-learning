@@ -29,6 +29,10 @@ AI Agent 相关开源项目收藏与源码学习导航。
 | --- | --- | --- |
 | [Codex](./02-agents/codex) | OpenAI 开源的终端编程 Agent。 | [openai/codex](https://github.com/openai/codex) |
 | [Hermes Agent](./02-agents/hermes-agent) | 支持工具、技能、记忆与多渠道交互的通用 Agent。 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
+| [Pi](./02-agents/pi) | 精简可扩展的 AI Agent 工具集与终端编程助手，包含统一 LLM API、Agent Loop 与 TUI/CLI。 | [earendil-works/pi](https://github.com/earendil-works/pi) |
+| [DeepSeek Harness](./02-agents/deepseek-harness) | DeepSeek 开源的插件化 Agent Harness，围绕“一切皆插件”设计。 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| [OpenCode](./02-agents/opencode) | 开源的终端编程 Agent，支持多模型与扩展工作流。 | [anomalyco/opencode](https://github.com/anomalyco/opencode) |
+| [Claude Code](./02-agents/claude-code) | Anthropic 的终端编程 Agent 工具，支持代码库理解、日常任务执行与 Git 工作流。 | [anthropics/claude-code](https://github.com/anthropics/claude-code) |
 
 ### 记忆与上下文
 

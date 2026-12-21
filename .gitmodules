@@ -43,3 +43,23 @@
 	url = https://github.com/confident-ai/deepeval.git
 	branch = main
 	shallow = true
+[submodule "02-agents/pi"]
+	path = 02-agents/pi
+	url = https://github.com/earendil-works/pi.git
+	branch = main
+	shallow = true
+[submodule "02-agents/deepseek-harness"]
+	path = 02-agents/deepseek-harness
+	url = https://github.com/deepseek-ai/deepseek-harness.git
+	branch = master
+	shallow = true
+[submodule "02-agents/opencode"]
+	path = 02-agents/opencode
+	url = https://github.com/anomalyco/opencode.git
+	branch = dev
+	shallow = true
+[submodule "02-agents/claude-code"]
+	path = 02-agents/claude-code
+	url = https://github.com/anthropics/claude-code.git
+	branch = main
+	shallow = true
